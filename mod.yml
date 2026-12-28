@@ -1,6 +1,6 @@
 title: Spanish Mix - Voces Extra en Japones
 originalAuthor: Svenchu
-description: Cambia las voces de las escenas Final Mix al JAPONES (nunca fueron dobladas al castellano).
+description: Cambia las voces de las escenas Final Mix al JAPONES (nunca fueron dobladas al castellano). Tiene que ir encima del mod "Spanish Mix - Voces en Castellano" en la lista.
 dependencies:
 game: kh2
 assets:
